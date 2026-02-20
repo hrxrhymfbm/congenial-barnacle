@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Kiro",
+  "version": "1.0",
+  "description": "A dark theme inspired by Kiro CLI",
+  "theme": {
+    "colors": {
+      "frame": [26, 32, 44],
+      "frame_inactive": [17, 24, 39],
+      "toolbar": [31, 41, 55],
+      "tab_text": [229, 231, 235],
+      "tab_background_text": [156, 163, 175],
+      "bookmark_text": [229, 231, 235],
+      "ntp_background": [17, 24, 39],
+      "ntp_text": [229, 231, 235],
+      "button_background": [255, 138, 0]
+    },
+    "tints": {
+      "buttons": [0.05, 0.8, 0.6]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}
